@@ -8,7 +8,7 @@ interface DomainGroup {
   category: string;
   icon: any;
   description: string;
-  skills: { name: string; level: 'Expert' | 'Advanced' }[];
+  skills: { name: string }[];
 }
 
 export default function Competencies() {
@@ -19,11 +19,11 @@ export default function Competencies() {
       icon: Server,
       description: 'Designing scalable RESTful APIs, async microservices, and multi-tenant SaaS backends.',
       skills: [
-        { name: 'Python', level: 'Expert' },
-        { name: 'Django', level: 'Expert' },
-        { name: 'FastAPI', level: 'Advanced' },
-        { name: 'Node.js', level: 'Advanced' },
-        { name: 'RESTful API Design', level: 'Expert' },
+        { name: 'Python' },
+        { name: 'Django' },
+        { name: 'FastAPI' },
+        { name: 'Node.js' },
+        { name: 'RESTful API Design' },
       ],
     },
     {
@@ -32,11 +32,11 @@ export default function Competencies() {
       icon: Code,
       description: 'Building high-performance, component-driven web interfaces with modern styling frameworks.',
       skills: [
-        { name: 'React.js', level: 'Expert' },
-        { name: 'Next.js', level: 'Expert' },
-        { name: 'Tailwind CSS', level: 'Expert' },
-        { name: 'Bootstrap', level: 'Advanced' },
-        { name: 'Component-Driven UI', level: 'Expert' },
+        { name: 'React.js', },
+        { name: 'Next.js', },
+        { name: 'Tailwind CSS', },
+        { name: 'Bootstrap', },
+        { name: 'Component-Driven UI', },
       ],
     },
     {
@@ -45,11 +45,11 @@ export default function Competencies() {
       icon: Bot,
       description: 'Architecting RAG models, MCP toolchains, autonomous agents, and Meta platform bots.',
       skills: [
-        { name: 'RAG Models', level: 'Expert' },
-        { name: 'MCP Tools', level: 'Expert' },
-        { name: 'Tool Calling', level: 'Expert' },
-        { name: 'Agentic AI Systems', level: 'Expert' },
-        { name: 'LLM Integration', level: 'Expert' },
+        { name: 'RAG Models', },
+        { name: 'MCP Tools', },
+        { name: 'Tool Calling', },
+        { name: 'Agentic AI Systems', },
+        { name: 'LLM Integration', },
       ],
     },
     {
@@ -58,10 +58,10 @@ export default function Competencies() {
       icon: Database,
       description: 'Schematic data modeling, relational database design, and end-to-end spec translation.',
       skills: [
-        { name: 'SaaS Design', level: 'Expert' },
-        { name: 'PostgreSQL', level: 'Advanced' },
-        { name: 'RESTful Schemas', level: 'Expert' },
-        { name: 'System Architecture', level: 'Advanced' },
+        { name: 'SaaS Design', },
+        { name: 'PostgreSQL', },
+        { name: 'RESTful Schemas', },
+        { name: 'System Architecture', },
       ],
     },
     {
@@ -70,10 +70,10 @@ export default function Competencies() {
       icon: Cloud,
       description: 'Deploying containerized microservices supporting product reliability and high uptime scale.',
       skills: [
-        { name: 'Docker', level: 'Advanced' },
-        { name: 'GCP (Google Cloud)', level: 'Advanced' },
-        { name: 'AWS (EC2)', level: 'Advanced' },
-        { name: 'Containerization', level: 'Advanced' },
+        { name: 'Docker', },
+        { name: 'GCP (Google Cloud)', },
+        { name: 'AWS (EC2)', },
+        { name: 'Containerization', },
       ],
     },
     {
@@ -82,10 +82,10 @@ export default function Competencies() {
       icon: Wrench,
       description: 'Leveraging AI-assisted development tools, API testing suites, and strict version control.',
       skills: [
-        { name: 'Cursor', level: 'Expert' },
-        { name: 'Git', level: 'Expert' },
-        { name: 'Postman', level: 'Expert' },
-        { name: 'UX Pilot', level: 'Advanced' },
+        { name: 'Cursor', },
+        { name: 'Git', },
+        { name: 'Postman', },
+        { name: 'UX Pilot', },
       ],
     },
   ];
@@ -142,7 +142,6 @@ export default function Competencies() {
                     >
                       <CheckCircle2 className="w-3 h-3 text-indigo-400 shrink-0" />
                       <span className="text-slate-200 font-medium">{skill.name}</span>
-                      <span className="text-[10px] text-slate-500">({skill.level})</span>
                     </div>
                   ))}
                 </div>
